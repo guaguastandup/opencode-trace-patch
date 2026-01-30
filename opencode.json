@@ -1,0 +1,21 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "myprovider": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "myopenai",
+      "options": {
+        "baseURL": "http://localhost:3000",
+        "apiKey": "sk-xxxxx",
+        "headers": {
+          "Authorization": "Bearer custom-token"
+        }
+      },
+      "models": {
+        "gpt-5-mini": {
+          "name": "gpt-5-mini",
+        }
+      }
+    }
+  }
+}
